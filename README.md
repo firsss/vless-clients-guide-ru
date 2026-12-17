@@ -101,3 +101,7 @@
 ## Дополнительное чтение
 
 [В чём разница между одним ключом VLESS и обновляемой подпиской](https://kupit-vless.top/articles/chto-takoe-vless-klyuch?utm_source=github&utm_medium=referral&utm_campaign=gh_clients_20261215&utm_content=profile_types) — разбор на сайте нашего сервиса Vigil VPN. Основные шаги выше подходят для совместимых подписок разных поставщиков.
+
+## Отдельные инструкции по ОС
+
+- [Happ на Windows — установка, SmartScreen и диагностика TUN/Wintun](happ-windows.md)
